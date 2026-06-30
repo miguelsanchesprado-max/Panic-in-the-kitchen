@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brownie — Panic in the kitchen</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-conteudo">
+      <h1> Panic in the kitchen</h1>
+      <p>Aonde o caos reina, é onde sai as melhores receitas</p>
+
+      <div class="botoes-leitura">
+        <button onclick="ativarLeitura()" aria-label="Ativar modo de leitura em voz alta">
+          🔊 Ativar Leitura
+        </button>
+        <button onclick="desativarLeitura()" aria-label="Desativar modo de leitura em voz alta">
+          🔇 Desativar Leitura
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="voltar-secao">
+      <a href="index.html" class="botao-voltar" aria-label="Voltar para a página inicial de receitas">
+        ← Voltar para receitas
+      </a>
+    </section>
+
+    <section class="receita-detalhe" aria-label="Receita de Brownie">
+      <article class="card card-detalhe">
+        <img src="imagens/browniecard.jpg" alt="Brownie de chocolate cortado em quadrados">
+        <h2>Brownie</h2>
+        <p>
+          Casquinha crocante por fora e centro úmido e intenso de chocolate.
+          O brownie é uma sobremesa irresistível, perfeita para qualquer ocasião.
+        </p>
+
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>200 g de chocolate meio amargo</li>
+          <li>150 g de manteiga</li>
+          <li>3 ovos</li>
+          <li>1½ xícara de açúcar</li>
+          <li>1 colher (chá) de essência de baunilha (opcional)</li>
+          <li>1 xícara de farinha de trigo</li>
+          <li>½ xícara de chocolate em pó</li>
+          <li>1 pitada de sal</li>
+        </ul>
+
+        <h3>Modo de preparo</h3>
+        <ol>
+          <li>Derreta o chocolate com a manteiga em banho-maria ou no micro-ondas.</li>
+          <li>Em outra tigela, bata os ovos com o açúcar até misturar bem.</li>
+          <li>Acrescente a baunilha e o chocolate derretido.</li>
+          <li>Adicione a farinha, o chocolate em pó e o sal, misturando delicadamente.</li>
+          <li>Despeje a massa em uma forma untada ou forrada com papel manteiga.</li>
+          <li>Asse em forno preaquecido a 180 °C por 25 a 30 minutos.</li>
+          <li>O brownie deve ficar com casquinha por cima e o centro levemente úmido.</li>
+          <li>Espere esfriar antes de cortar em quadrados e servir.</li>
+        </ol>
+
+        <button onclick="mostrarMensagem('Brownie')">
+          Gostei dessa receita!
+        </button>
+      </article>
+    </section>
+
+    <section class="video" aria-label="Vídeo da receita de Brownie">
+      <h2>Vídeo da Receita</h2>
+      <div class="carrossel">
+        <div class="carrossel-conteudo">
+          <div class="video-slide ativo" data-titulo="Brownie">
+            <h3>Vídeo: Brownie</h3>
+            <iframe
+        src="https://www.youtube.com/embed/C-13l8jxfcA"
+        title="Vídeo de receita de brownie"
+        loading="lazy"
+         allowfullscreen>
+</iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

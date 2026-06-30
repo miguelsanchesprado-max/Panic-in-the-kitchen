@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brigadeiro Cremoso — Panic in the kitchen</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-conteudo">
+      <h1> Panic in the kitchen</h1>
+      <p>Aonde o caos reina, é onde sai as melhores receitas</p>
+
+      <div class="botoes-leitura">
+        <button onclick="ativarLeitura()" aria-label="Ativar modo de leitura em voz alta">
+          🔊 Ativar Leitura
+        </button>
+        <button onclick="desativarLeitura()" aria-label="Desativar modo de leitura em voz alta">
+          🔇 Desativar Leitura
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="voltar-secao">
+      <a href="index.html" class="botao-voltar" aria-label="Voltar para a página inicial de receitas">
+        ← Voltar para receitas
+      </a>
+    </section>
+
+    <section class="receita-detalhe" aria-label="Receita de Brigadeiro Cremoso">
+      <article class="card card-detalhe">
+        <img src="imagens/brigadeirocard.jpg" alt="Brigadeiro cremoso em uma tigela">
+        <h2>Brigadeiro Cremoso</h2>
+        <p>
+          O brigadeiro cremoso é uma versão de colher do nosso doce mais querido.
+          Perfeito para comer puro, com frutas ou como cobertura de bolos e tortas.
+        </p>
+
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>1 lata ou caixinha de leite condensado (395 g)</li>
+          <li>1 caixa de creme de leite (200 g)</li>
+          <li>2 colheres (sopa) de chocolate em pó (50% cacau ou achocolatado)</li>
+          <li>1 colher (sopa) de manteiga</li>
+        </ul>
+
+        <h3>Modo de preparo</h3>
+        <ol>
+          <li>Coloque todos os ingredientes em uma panela.</li>
+          <li>Misture bem antes de ligar o fogo.</li>
+          <li>Cozinhe em fogo baixo, mexendo sempre.</li>
+          <li>Quando começar a engrossar, continue mexendo por mais 3 a 5 minutos.</li>
+          <li>Desligue o fogo quando atingir uma consistência cremosa.</li>
+          <li>Transfira para um recipiente e deixe esfriar antes de servir.</li>
+        </ol>
+
+        <button onclick="mostrarMensagem('Brigadeiro Cremoso')">
+          Gostei dessa receita!
+        </button>
+      </article>
+    </section>
+
+    <section class="video" aria-label="Vídeo da receita de Brigadeiro Cremoso">
+      <h2>Vídeo da Receita</h2>
+      <div class="carrossel">
+        <div class="carrossel-conteudo">
+          <div class="video-slide ativo" data-titulo="Brigadeiro Cremoso">
+            <h3>Vídeo: Brigadeiro Cremoso</h3>
+           <iframe
+        src="https://www.youtube.com/embed/rh-SlxmZdzQ"
+         title="Vídeo de receita de brigadeiro cremoso"
+         loading="lazy"
+        allowfullscreen>
+</iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

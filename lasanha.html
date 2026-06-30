@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lasanha para a Família — Panic in the kitchen</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-conteudo">
+      <h1> Panic in the kitchen</h1>
+      <p>Aonde o caos reina, é onde sai as melhores receitas</p>
+
+      <div class="botoes-leitura">
+        <button onclick="ativarLeitura()" aria-label="Ativar modo de leitura em voz alta">
+          🔊 Ativar Leitura
+        </button>
+        <button onclick="desativarLeitura()" aria-label="Desativar modo de leitura em voz alta">
+          🔇 Desativar Leitura
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="voltar-secao">
+      <a href="index.html" class="botao-voltar" aria-label="Voltar para a página inicial de receitas">
+        ← Voltar para receitas
+      </a>
+    </section>
+
+    <section class="receita-detalhe" aria-label="Receita de Lasanha para a Família">
+      <article class="card card-detalhe">
+        <img src="imagens/lasanhacard.jpg" alt="Lasanha gratinada em travessa">
+        <h2>Lasanha para a Família</h2>
+        <p>
+          A lasanha é aquele prato clássico que reúne todo mundo em volta da mesa.
+          Camadas de massa, molho saboroso e muito queijo derretido — uma combinação perfeita.
+        </p>
+
+        <h3>Ingredientes — Molho</h3>
+        <ul>
+          <li>1 kg de carne moída</li>
+          <li>2 colheres (sopa) de óleo</li>
+          <li>1 cebola picada</li>
+          <li>3 dentes de alho picados</li>
+          <li>2 sachês de molho de tomate (340 g cada)</li>
+          <li>Sal a gosto</li>
+          <li>Pimenta-do-reino a gosto</li>
+          <li>Orégano a gosto</li>
+        </ul>
+
+        <h3>Ingredientes — Montagem</h3>
+        <ul>
+          <li>500 g de massa para lasanha</li>
+          <li>400 g de presunto fatiado</li>
+          <li>500 g de muçarela fatiada</li>
+          <li>100 g de queijo parmesão ralado</li>
+        </ul>
+
+        <h3>Modo de preparo</h3>
+        <ol>
+          <li>Refogue a cebola e o alho no óleo.</li>
+          <li>Acrescente a carne moída e cozinhe até secar toda a água.</li>
+          <li>Tempere com sal, pimenta e orégano.</li>
+          <li>Adicione o molho de tomate e cozinhe por cerca de 10 minutos.</li>
+          <li>Em uma travessa, espalhe um pouco de molho.</li>
+          <li>Faça camadas de massa, molho, presunto e muçarela.</li>
+          <li>Repita as camadas até terminar os ingredientes.</li>
+          <li>Finalize com molho, muçarela e parmesão ralado.</li>
+          <li>Cubra com papel-alumínio e asse em forno preaquecido a 180 °C por 35 minutos.</li>
+          <li>Retire o papel-alumínio e deixe gratinar por mais 10 a 15 minutos.</li>
+          <li>Aguarde cerca de 10 minutos antes de servir.</li>
+        </ol>
+
+        <button onclick="mostrarMensagem('Lasanha para a Família')">
+          Gostei dessa receita!
+        </button>
+      </article>
+    </section>
+
+    <section class="video" aria-label="Vídeo da receita de Lasanha">
+      <h2>Vídeo da Receita</h2>
+      <div class="carrossel">
+        <div class="carrossel-conteudo">
+          <div class="video-slide ativo" data-titulo="Lasanha para a Família">
+            <h3>Vídeo: Lasanha para a Família</h3>
+           <iframe
+            src="https://www.youtube.com/embed/2kW8hjum1zM"
+            title="Vídeo de receita de lasanha para a família"
+            loading="lazy"
+            allowfullscreen>
+</iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receitas da Turma</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-conteudo">
+      <h1> Panic in the kitchen</h1>
+      <p>Aonde o caos reina, é onde sai as melhores receitas</p>
+
+      <div class="botoes-leitura">
+        <button onclick="ativarLeitura()" aria-label="Ativar modo de leitura em voz alta">
+          🔊 Ativar Leitura
+        </button>
+        <button onclick="desativarLeitura()" aria-label="Desativar modo de leitura em voz alta">
+          🔇 Desativar Leitura
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="introducao">
+      <h2>Bem vindo!</h2>
+      <p>Aqui você encontrará receitas fáceis, criativas e fáceis de fazer!</p>
+    </section>
+
+    <section class="receitas" aria-label="Lista de receitas principais">
+
+      <article class="card">
+        <img src="imagens/bolo.jpg" alt="Imagem de um bolo de chocolate">
+        <h2>Bolo de Chocolate</h2>
+        <p>
+          Poucas receitas são tão tentadoras quanto um bom bolo de chocolate.
+          Essa versão é simples, macia e com uma cobertura cremosa irresistível.
+        </p>
+        <h3>Ingredientes (Massa):</h3>
+        <ul>
+          <li>3 ovos</li>
+          <li>1 e 1/2 xícara de açúcar</li>
+          <li>2 xícaras de farinha</li>
+          <li>1 xícara de chocolate em pó</li>
+          <li>1/2 xícara de óleo</li>
+          <li>1 colher de fermento</li>
+          <li>1 pitada de sal</li>
+          <li>1 xícara de água quente</li>
+        </ul>
+        <h3>Modo de preparo</h3>
+        <p>
+          Bata todos os ingredientes, coloque em uma forma untada e asse por
+          aproximadamente 40 minutos.
+        </p>
+        <button onclick="mostrarMensagem('Bolo de Chocolate')">
+          Gostei dessa receita!
+        </button>
+      </article>
+
+      <article class="card">
+        <img src="imagens/pizza.gif" alt="GIF animado de uma pizza">
+        <h2>Pizza Caseira</h2>
+        <p>Fazer pizza em casa é simples e delicioso.</p>
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>Farinha de trigo</li>
+          <li>Óleo</li>
+          <li>Sal</li>
+          <li>Açúcar</li>
+          <li>Água morna</li>
+          <li>Fermento biológico</li>
+        </ul>
+        <h3>Modo de preparo</h3>
+        <p>Misture os ingredientes, deixe a massa crescer e asse até dourar.</p>
+        <button onclick="mostrarMensagem('Pizza Caseira')">
+          Gostei dessa receita!
+        </button>
+      </article>
+
+    </section>
+
+    
+
+    <section id="recomendacoes" class="receitas" hidden aria-label="Receitas recomendadas">
+      <a href="brownie.html" class="card-link">
+        <article class="card">
+          <img src="imagens/brownie.jpg" alt="Brownie de chocolate">
+          <h2>Brownie</h2>
+          <p>Uma receita de brownie fácil com poucos ingredientes.</p>
+        </article>
+      </a>
+
+      <a href="brigadeiro.html" class="card-link">
+        <article class="card">
+          <img src="imagens/brigadeiro.jpg" alt="Brigadeiros em forminhas">
+          <h2>Brigadeiro</h2>
+          <p>Receita de brigadeiro cremoso.</p>
+        </article>
+      </a>
+
+      <a href="lasanha.html" class="card-link">
+        <article class="card">
+          <img src="imagens/lasanha.jpg" alt="Lasanha assada em travessa">
+          <h2>Lasanha</h2>
+          <p>Receita de lasanha para a família.</p>
+        </article>
+      </a>
+
+      <a href="pao.html" class="card-link">
+        <article class="card">
+          <img src="imagens/pao.jpg" alt="Pão caseiro fatiado">
+          <h2>Pão Caseiro</h2>
+          <p>Receita de pão caseiro.</p>
+        </article>
+      </a>
+    </section>
+
+    <section class="video" aria-label="Carrossel de vídeos de receitas">
+      <h2>Vídeos de Receitas</h2>
+      <div class="carrossel">
+        <div class="carrossel-conteudo">
+
+          <div class="video-slide ativo" data-titulo="Pizza Caseira">
+            <h3>Vídeo: Pizza Caseira</h3>
+            <iframe
+              src="https://www.youtube.com/embed/vmnADSGHml0"
+              title="Vídeo de receita de pizza caseira"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="video-slide" data-titulo="Bolo de Chocolate">
+            <h3>Vídeo: Bolo de Chocolate</h3>
+            <iframe
+              src="https://www.youtube.com/watch?v=-Zl4tbPzn3c"
+              title="Vídeo de receita de bolo de chocolate"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="indicadores" role="tablist">
+        <button class="indicador ativo" onclick="irParaVideo(0)" aria-label="Ir para vídeo 1">1</button>
+        <button class="indicador" onclick="irParaVideo(1)" aria-label="Ir para vídeo 2">2</button>
+      </div>
+
+      <p class="contador" id="contadorVideo">Vídeo 1 de 2 — Pizza Caseira</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

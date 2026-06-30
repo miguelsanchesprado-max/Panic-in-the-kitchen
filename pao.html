@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pão Caseiro — Panic in the kitchen</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-conteudo">
+      <h1> Panic in the kitchen</h1>
+      <p>Aonde o caos reina, é onde sai as melhores receitas</p>
+
+      <div class="botoes-leitura">
+        <button onclick="ativarLeitura()" aria-label="Ativar modo de leitura em voz alta">
+          🔊 Ativar Leitura
+        </button>
+        <button onclick="desativarLeitura()" aria-label="Desativar modo de leitura em voz alta">
+          🔇 Desativar Leitura
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="voltar-secao">
+      <a href="index.html" class="botao-voltar" aria-label="Voltar para a página inicial de receitas">
+        ← Voltar para receitas
+      </a>
+    </section>
+
+    <section class="receita-detalhe" aria-label="Receita de Pão Caseiro">
+      <article class="card card-detalhe">
+        <img src="imagens/paocard.jpg" alt="Pão caseiro fatiado sobre tábua de madeira">
+        <h2>Pão Caseiro</h2>
+        <p>
+          Nada como o cheiro de pão fresquinho saindo do forno. Essa receita é simples,
+          fofinha e perfeita para o café da manhã ou lanche da tarde.
+        </p>
+
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>500 g de farinha de trigo (aproximadamente 4 xícaras)</li>
+          <li>10 g de fermento biológico seco (1 sachê)</li>
+          <li>250 ml de leite morno</li>
+          <li>2 colheres (sopa) de açúcar</li>
+          <li>1 colher (chá) de sal</li>
+          <li>2 colheres (sopa) de manteiga ou margarina</li>
+          <li>1 ovo</li>
+        </ul>
+
+        <h3>Modo de preparo</h3>
+        <ol>
+          <li>Em uma tigela, misture o leite morno, o açúcar e o fermento. Deixe descansar por 5 a 10 minutos.</li>
+          <li>Acrescente o ovo, a manteiga e o sal.</li>
+          <li>Adicione a farinha aos poucos, misturando até formar uma massa.</li>
+          <li>Sove por cerca de 10 a 15 minutos, até ficar lisa e elástica.</li>
+          <li>Cubra a tigela com um pano e deixe crescer por aproximadamente 1 hora, ou até dobrar de volume.</li>
+          <li>Modele o pão e coloque em uma forma untada.</li>
+          <li>Deixe crescer novamente por cerca de 30 minutos.</li>
+          <li>Asse em forno preaquecido a 180 °C por 35 a 40 minutos, até dourar.</li>
+          <li>Retire do forno, espere alguns minutos e desenforme.</li>
+        </ol>
+
+        <button onclick="mostrarMensagem('Pão Caseiro')">
+          Gostei dessa receita!
+        </button>
+      </article>
+    </section>
+
+    <section class="video" aria-label="Vídeo da receita de Pão Caseiro">
+      <h2>Vídeo da Receita</h2>
+      <div class="carrossel">
+        <div class="carrossel-conteudo">
+          <div class="video-slide ativo" data-titulo="Pão Caseiro">
+            <h3>Vídeo: Pão Caseiro</h3>
+            <iframe
+            src="https://www.youtube.com/embed/P-_YQwR04CQ"
+            title="Vídeo de receita de pão caseiro"
+            loading="lazy"
+            allowfullscreen>
+</iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
